@@ -6,11 +6,18 @@
 
 Pager Woke Grandma (she fixed prod, grounded the team). `main.py` writes that single three-word production outage alert to `/output/entry.txt`.
 
+The pager skipped the whole on-call rotation, woke grandma, and she
+fixed production herself — then grounded the team like kids. The
+parenthetical is a second punch, not an explanation of the first.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
+
+That writes the 54-character alert, one line, to `/output/entry.txt`
+(or to `$ENTRY_OUTPUT` when that variable is set, for local checks).
 
 ---
 
